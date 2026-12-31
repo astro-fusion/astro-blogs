@@ -1,6 +1,6 @@
 {
   "locale": "en",
-  "count": 1347,
+  "count": 1348,
   "articles": [
     {
       "path": "01_Rasi/0101_Mesha.mdx",
@@ -4596,6 +4596,12 @@
       "path": "11_Planets_Conjunctions/4_Planet_Conjuctions/1105060709_Jupiter_Venus_Saturn_and_Ketu_in_conjunction.mdx",
       "title": "Jupiter, Venus, Saturn, and Ketu in conjunction",
       "description": "|",
+      "locale": "en"
+    },
+    {
+      "path": "12_Articles/122_Blogs/2027-horoscope-rashifal-all-12-signs.mdx",
+      "title": "2027 Horoscope & Rashifal: All 12 Signs (Lagna & Moon Sign Transit Guide)",
+      "description": "Complete 2027 Vedic & Western horoscope for all 12 signs (Aries/Mesha to Pisces/Meena), covering Saturn in Pisces & Aries, Exalted Jupiter in Cancer, Rahu-Ketu in Capricorn-Cancer, and Sade Sati 2027.",
       "locale": "en"
     },
     {

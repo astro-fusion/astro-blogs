@@ -4,7 +4,7 @@
     "hi",
     "ne"
   ],
-  "totalArticles": 1359,
+  "totalArticles": 1360,
   "articles": {
     "01_Rasi/0101_Mesha.mdx": {
       "path": "01_Rasi/0101_Mesha.mdx",
@@ -6899,6 +6899,13 @@
         "ne"
       ],
       "title": "Jupiter, Venus, Saturn, and Ketu in conjunction"
+    },
+    "12_Articles/122_Blogs/2027-horoscope-rashifal-all-12-signs.mdx": {
+      "path": "12_Articles/122_Blogs/2027-horoscope-rashifal-all-12-signs.mdx",
+      "availableLocales": [
+        "en"
+      ],
+      "title": "2027 Horoscope & Rashifal: All 12 Signs (Lagna & Moon Sign Transit Guide)"
     },
     "12_Articles/122_Blogs/Astrology_vs_Mental_Health.mdx": {
       "path": "12_Articles/122_Blogs/Astrology_vs_Mental_Health.mdx",
